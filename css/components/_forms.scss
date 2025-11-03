@@ -1,0 +1,44 @@
+.appointment-section, .devis {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 80px 20px;
+    background-color: oklch(54.762% 0.08908 213.387 / 0.265);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.appointment-form, .devis-form {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.appointment-form label, .devis-form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea,
+.devis-form input,
+.devis-form select,
+.devis-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+// Responsive
+@media (max-width: 640px) {
+    .appointment-section, .devis {
+        padding: 30px 10px;
+    }
+    .appointment-form, .devis-form {
+        max-width: 100%;
+    }
+}

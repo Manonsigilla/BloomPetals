@@ -1,0 +1,24 @@
+footer {
+    background-color: oklch(20% 0.1 250);
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.footer-menu {
+    display: flex;
+    gap: 30px;
+}
+.footer-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+.footer-menu a:hover {
+    color: oklch(45% 0.2 200);
+}

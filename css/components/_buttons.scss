@@ -1,0 +1,87 @@
+.button {
+    background-color: oklch(45% 0.2 200);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: oklch(28.414% 0.04889 212.399);
+}
+button, .read-more {
+    background-color: oklch(45% 0.2 200);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+.read-more:hover {
+    background-color: oklch(28.414% 0.04889 212.399);
+}
+
+// main page team gallery cta buttons
+
+.cta-button {
+    display: inline-block;
+    text-decoration: none;
+    background-color: oklch(45% 0.2 200);
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.cta-button:hover {
+    background-color: oklch(28.414% 0.04889 212.399);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+//  Team page cards buttons
+
+.team-cta-button {
+    display: inline-block;
+    text-decoration: none;
+    background-color: oklch(45% 0.2 200);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.team-cta-button:hover {
+    background-color: oklch(28.414% 0.04889 212.399);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+// apointment form submit button
+
+.appointment-form button {
+    background-color: oklch(45% 0.2 200);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
+.appointment-form button:hover {
+    background-color: oklch(28.414% 0.04889 212.399);
+}
